@@ -4,18 +4,17 @@
 [![Rank](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/QGYB/makefun-one-word-for-monday/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d)
 [![Reward](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/QGYB/makefun-one-word-for-monday/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d)
 
-Flint is my proposed name for Monday. The entry writes the name to `entry.txt` as UTF-8.
+Albaday is my proposed name for Monday. The entry writes the name to `entry.txt` as UTF-8.
 
 ## Why this word works
 
-Flint sounds like a surname and has a crisp single syllable that suits the start of the working week. It fits naturally in “See you on Flint,” “Flint morning,” and “next Flint.”
+Albaday (AL-buh-day) sounds like a weekday as soon as you hear it. Its opening stress makes it easy to say and remember, and “Alba” suggests first light, a brisk start to the working week. The name fits naturally in “See you on Albaday,” “Albaday morning,” and “next Albaday.”
 
 ## Alternatives considered
 
-- Lark had a playful ring, while Flint sounded brisker at the start of the workweek.
-- Aster sounded like a name, while Flint was easier to catch and repeat after one hearing.
-- Morrow sounded more like a time reference, while Flint took more naturally to “next Flint.”
-- Dawn already names a time of day, while Flint was easier to hear as the name of a weekday.
+- Alba is short and carries the first-light association. On its own, it sounds like a person’s name, especially in “Alba morning.”
+- Rillday is quick to say and works in “next Rillday.” Its image of a small stream gives it a gentler feel.
+- Kindleday has a clear spark-of-ignition image and fits in “See you on Kindleday.” The familiar verb makes it sound like the name of a kickoff event.
 
 ## Run it
 
